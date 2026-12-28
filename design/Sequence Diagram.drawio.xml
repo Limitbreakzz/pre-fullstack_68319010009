@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="หน้า-1" id="RTo8vUL0tEaavdVBFOTP">
+    <mxGraphModel dx="1334" dy="1520" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="722" width="1303" x="47" y="-108" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;" value="Customer" vertex="1">
+          <mxGeometry height="94" width="47" x="108" y="-83" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=1;fontSize=13;" value="Customer" vertex="1">
+          <mxGeometry height="94" width="47" x="108" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Mobile Application" vertex="1">
+          <mxGeometry height="79" width="151" x="270" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Drink API" vertex="1">
+          <mxGeometry height="79" width="151" x="559" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Drink Controller" vertex="1">
+          <mxGeometry height="79" width="151" x="848" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Database" vertex="1">
+          <mxGeometry height="79" width="151" x="1137" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Mobile Application" vertex="1">
+          <mxGeometry height="79" width="151" x="270" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Drink API" vertex="1">
+          <mxGeometry height="79" width="151" x="559" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Drink Controller" vertex="1">
+          <mxGeometry height="79" width="151" x="848" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Database" vertex="1">
+          <mxGeometry height="79" width="151" x="1137" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-19" edge="1" parent="1" source="x6IEjdt4_zSfLF_QA7Uj-7" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x6IEjdt4_zSfLF_QA7Uj-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="662" y="367" as="sourcePoint" />
+            <mxPoint x="712" y="317" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-20" edge="1" parent="1" source="x6IEjdt4_zSfLF_QA7Uj-8" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x6IEjdt4_zSfLF_QA7Uj-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="747" as="sourcePoint" />
+            <mxPoint x="670" y="248" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-21" edge="1" parent="1" source="x6IEjdt4_zSfLF_QA7Uj-9" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="x6IEjdt4_zSfLF_QA7Uj-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1045" y="768" as="sourcePoint" />
+            <mxPoint x="1045" y="269" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-22" edge="1" parent="1" source="x6IEjdt4_zSfLF_QA7Uj-10" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x6IEjdt4_zSfLF_QA7Uj-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1035" y="964" as="sourcePoint" />
+            <mxPoint x="1035" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-25" edge="1" parent="1" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="131.5" y="461.28" as="sourcePoint" />
+            <mxPoint x="131.5" y="45" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-31" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="131" y="269" as="sourcePoint" />
+            <mxPoint x="344.6099999999999" y="269" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-33" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="345.39" y="224" as="sourcePoint" />
+            <mxPoint x="130.83" y="224" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-34" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="344.55999999999995" y="430" as="sourcePoint" />
+            <mxPoint x="130" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-35" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="345.9" y="89" as="sourcePoint" />
+            <mxPoint x="634" y="89" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-36" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="633.99" y="212" as="sourcePoint" />
+            <mxPoint x="344.44" y="212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-38" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="345" y="280" as="sourcePoint" />
+            <mxPoint x="633.1" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-39" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="633.55" y="419" as="sourcePoint" />
+            <mxPoint x="344" y="419" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-40" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="923.55" y="401" as="sourcePoint" />
+            <mxPoint x="634" y="401" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-41" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1211.55" y="382" as="sourcePoint" />
+            <mxPoint x="922" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-42" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635" y="297" as="sourcePoint" />
+            <mxPoint x="923.0999999999999" y="297" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-43" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="924" y="316" as="sourcePoint" />
+            <mxPoint x="1212.1" y="316" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-44" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="636" y="104" as="sourcePoint" />
+            <mxPoint x="924.1" y="104" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-45" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="923.55" y="201" as="sourcePoint" />
+            <mxPoint x="634" y="201" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-46" edge="1" parent="1" style="endArrow=classic;html=1;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1213.55" y="184" as="sourcePoint" />
+            <mxPoint x="924" y="184" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-47" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="925" y="120" as="sourcePoint" />
+            <mxPoint x="1213.1" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-54" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="2. GET /api/drinks" vertex="1">
+          <mxGeometry height="30" width="201" x="390" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-55" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="3. ส่งคำขอรายการเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="667" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-56" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="4. ค้นหาข้อมูลเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="966" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-58" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="5. ส่งข้อมูลเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="968" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-59" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="6. ส่งผลลัพธ์ข้อมูล" vertex="1">
+          <mxGeometry height="30" width="201" x="667" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-60" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="7. Response 200 OK (JSON)" vertex="1">
+          <mxGeometry height="30" width="201" x="390" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-62" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="132" y="76" as="sourcePoint" />
+            <mxPoint x="345.6099999999999" y="76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-63" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="8. แสดงชื่อ ราคา และรูปภาพสินค้า" vertex="1">
+          <mxGeometry height="30" width="201" x="136" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-64" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="1. เปิดเมนูรายการเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="136" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-65" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="9. เลือกเครื่องดื่มที่สนใจ" vertex="1">
+          <mxGeometry height="30" width="201" x="136" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-66" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="10. GET /api/drinks/{id}" vertex="1">
+          <mxGeometry height="30" width="201" x="390" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-67" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="11. ขอรายละเอียดเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="667" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-68" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="12. ค้นหาข้อมูลตาม ID" vertex="1">
+          <mxGeometry height="30" width="201" x="968" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-69" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="13. ส่งรายละเอียดเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="968" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-70" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="14. ส่งรายละเอียดสินค้า" vertex="1">
+          <mxGeometry height="30" width="201" x="667" y="371" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-71" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="15. Response 200 OK (JSON)" vertex="1">
+          <mxGeometry height="30" width="201" x="390" y="389" as="geometry" />
+        </mxCell>
+        <mxCell id="x6IEjdt4_zSfLF_QA7Uj-72" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=13;" value="16. แสดงรายละเอียดเครื่องดื่ม" vertex="1">
+          <mxGeometry height="30" width="201" x="136" y="401" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

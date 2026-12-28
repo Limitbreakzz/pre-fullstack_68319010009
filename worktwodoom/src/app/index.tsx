@@ -1,0 +1,27 @@
+import { Link } from 'expo-router';
+import { Pressable, Text, View, StyleSheet  } from "react-native";
+
+export default function Index() {
+  return (
+    <View style={styles.container}>
+      <Link href="/profile" asChild>
+        <Pressable>
+          <Text>Profile</Text>
+        </Pressable>
+      </Link>
+      <Link href="/students">
+        <Pressable>
+          <Text>Profile</Text>
+        </Pressable>
+      </Link>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+});
