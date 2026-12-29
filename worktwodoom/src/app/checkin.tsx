@@ -64,7 +64,11 @@ const Checkin = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 16, gap: 12 },
+  container: { 
+    flex: 1, 
+    padding: 16, 
+    gap: 12 
+  },
   input: {
     borderWidth: 1,
     borderColor: "#cbd5e1",
@@ -85,8 +89,14 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: "bold",
   },
-  list: { gap: 8 },
-  empty: { textAlign: "center", color: "#94a3b8", marginTop: 24 },
+  list: { 
+    gap: 8 
+  },
+  empty: { 
+    textAlign: "center", 
+    color: "#94a3b8", 
+    marginTop: 24 
+  },
   row: {
     flexDirection: "row",
     alignItems: "center",
@@ -95,8 +105,12 @@ const styles = StyleSheet.create({
     padding: 14,
     elevation: 1,
   },
-  nameBox: { flex: 1 },
-  name: { fontSize: 17 },
+  nameBox: { 
+    flex: 1 
+  },
+  name: { 
+    fontSize: 17 
+  },
 });
 
 export default Checkin;

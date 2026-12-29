@@ -17,10 +17,23 @@ const SummaryBar = (props: SummaryBarProps) => {
 };
 
 const styles = StyleSheet.create({
-  bar: { backgroundColor: "#dbeafe", borderRadius: 10, padding: 12, alignItems: "center" },
-  barAllPresent: { backgroundColor: "#dcfce7" },
-  text: { fontSize: 18, fontWeight: "bold", color: "#1d4ed8" },
-  textAllPresent: { color: "#15803d" },
+  bar: { 
+    backgroundColor: "#dbeafe", 
+    borderRadius: 10, 
+    padding: 12, 
+    alignItems: "center" 
+  },
+  barAllPresent: { 
+    backgroundColor: "#dcfce7" 
+  },
+  text: { 
+    fontSize: 18, 
+    fontWeight: "bold", 
+    color: "#1d4ed8" 
+  },
+  textAllPresent: { 
+    color: "#15803d" 
+  },
 });
 
 export default SummaryBar;

@@ -42,8 +42,19 @@ export default function StudentCard( props : StudentCardProps) {
       justifyContent: "center",
       alignItems: "center",
     },
-    avatarText: { color: "#fff", fontSize: 28, fontWeight: "bold" },
-    info: { flex: 1 },
-    name: { fontSize: 18, fontWeight: "bold" },
-    detail: { color: "#64748b" },
+    avatarText: { 
+      color: "#fff", 
+      fontSize: 28, 
+      fontWeight: "bold" 
+    },
+    info: { 
+      flex: 1 
+    },
+    name: { 
+      fontSize: 18, 
+      fontWeight: "bold" 
+    },
+    detail: { 
+      color: "#64748b" 
+    },
   });

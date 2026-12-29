@@ -14,7 +14,10 @@ const IdCard = () => {
 };
 
 const styles = StyleSheet.create({
-  list: { padding: 16, gap: 12 },
+  list: { 
+    padding: 16, 
+    gap: 12 
+  },
 });
 
 export default IdCard;
