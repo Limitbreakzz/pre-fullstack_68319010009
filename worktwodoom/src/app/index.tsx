@@ -11,7 +11,12 @@ export default function Index() {
       </Link>
       <Link href="/students">
         <Pressable>
-          <Text>Profile</Text>
+          <Text>Students</Text>
+        </Pressable>
+      </Link>
+      <Link href="/tasks">
+        <Pressable>
+          <Text>Tasks</Text>
         </Pressable>
       </Link>
     </View>
