@@ -6,5 +6,5 @@ export type Student = {
 };
 
 export type AttendanceStudent = Student & {
-    persent: boolean;
+    present: boolean;
 };
