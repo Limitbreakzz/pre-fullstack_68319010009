@@ -4,3 +4,7 @@ export type Student = {
     age: number;
     major: string;
 };
+
+export type AttendanceStudent = Student & {
+    persent: boolean;
+};

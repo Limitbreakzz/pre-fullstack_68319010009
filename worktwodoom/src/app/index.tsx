@@ -19,6 +19,11 @@ export default function Index() {
           <Text>Tasks</Text>
         </Pressable>
       </Link>
+      <Link href="/idcard">
+        <Pressable>
+          <Text>Student ID card</Text>
+        </Pressable>
+      </Link>
     </View>
   );
 }
